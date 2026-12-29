@@ -1,18 +1,25 @@
-# Activa en casa · Maripaz y Pepe
+# Activa en casa 2.0
 
-Web-app estática preparada para Vercel. No necesita framework ni comando de compilación.
+Actualización de la aplicación de Maripaz y Pepe.
+
+## Archivos
+- `index.html`
+- `styles.css`
+- `app.js`
+- `sw.js`
+- `manifest.webmanifest`
+
+Conserva en `assets/` los archivos originales `pepe-maripaz.png` e `icon.svg` del repositorio.
+
+## Cambios
+- Biblioteca ampliada con 27 rutinas en cinco categorías.
+- Videoteca con reproducción integrada de YouTube, pantalla completa del reproductor y enlaces alternativos.
+- Paisajes de ciclismo virtual.
+- Avatares y mensajes de acompañamiento en las pantallas.
+- Conserva el historial local, calendario y cronómetro.
+- Caché actualizada a `activa-casa-v2-0`.
 
 ## Publicación
-1. Descomprime el ZIP.
-2. Sube la carpeta a un repositorio Git (GitHub, por ejemplo).
-3. Entra en https://vercel.com → Add New → Project y conecta ese repositorio.
-4. Deja Framework Preset en Other, Build Command vacío y Output Directory como `.` (o raíz del proyecto), y pulsa Deploy.
-5. Vercel te dará una dirección `https://...vercel.app`.
+Sube los archivos a la rama `version-2-0` sustituyendo los existentes. No borres la carpeta `assets`. Comprueba la vista previa de Vercel antes de fusionar o publicar.
 
-Alternativa con Node.js instalado: abre terminal dentro de la carpeta y ejecuta `npx vercel`, después `npx vercel --prod`.
-
-## Instalar en iPhone
-Abre el enlace publicado con Safari → botón Compartir → Añadir a pantalla de inicio.
-
-## Notas
-El registro se guarda en el navegador de ese dispositivo, no se sincroniza. Los enlaces de vídeo son búsquedas de YouTube, no una selección médica validada. Las rutinas son ejemplos generales, no sustituyen una valoración médica/fisioterapéutica. Por dolor de rodilla, equilibrio limitado y medicación, conviene confirmar con su profesional sanitario qué actividad es adecuada antes de empezar. Parar ante dolor, mareo o inestabilidad.
+Nota: la función de emitir a TV no se puede garantizar desde un iframe incrustado. En Android se puede usar el botón Cast de YouTube cuando esté disponible o transmitir la pantalla desde los ajustes rápidos del teléfono.
