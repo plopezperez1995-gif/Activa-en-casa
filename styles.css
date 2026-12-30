@@ -27,3 +27,13 @@ dialog{width:92%;max-width:480px;border:0;border-radius:24px;background:#fffaf2;
 .days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}.days button,.chips button{border:2px solid #2f6b52;background:#fff;border-radius:16px;padding:10px}.days i{display:block;font-style:normal}.days .on,.chips .on{background:#2f6b52;color:#fff}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.grid button{border:0;background:#fff;border-radius:14px;padding:0 0 6px;overflow:hidden}.grid img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
 .move{background:#fff;border-radius:20px;padding:8px 16px;margin:12px 0}.move .fig{width:55%}
+.cover{width:100%;height:auto;max-height:320px;object-fit:cover;border-radius:24px}.chips.two{margin-top:10px}.chips.two button{flex:1}
+.cover{max-height:none}
+#help{display:none}header .install{font-size:15px;padding:8px 10px}.brand{font-size:17px}.today{margin-bottom:12px}
+#app>*{animation:entra .35s ease both}@keyframes entra{from{opacity:0;transform:translateY(10px)}}
+button:active{transform:scale(.97)}
+.goal{background:#fff;border-radius:18px;padding:12px;font-size:17px}.goal div{height:14px;background:#e9e2d3;border-radius:9px;margin-top:8px;overflow:hidden}.goal i{display:block;height:100%;background:#2f6b52;transition:width 1s}
+.party{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:20}.party i{position:absolute;top:-40px;font-style:normal;font-size:28px;animation:cae 2.5s linear forwards}@keyframes cae{to{transform:translateY(105vh) rotate(360deg)}}
+.say svg circle[r="2.8"],.say svg circle[r="3"],.say svg circle[r="2.4"]{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}@keyframes blink{96%{transform:scaleY(.1)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.brand,.acts,header .install{white-space:nowrap}.brand{font-size:15px}header .install{font-size:14px}
